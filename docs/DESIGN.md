@@ -42,7 +42,7 @@ export const sticker = { ...outline, boxShadow: `4px 4px 0px ${colors.ink}` };
 - **Chip (button):** pill, sticker style, bold 14, at least 44 tall. Selected is `lime`. When pressed, move 3px down and right and shrink the shadow.
 - **Card:** sticker style, radius 20, padding 16. White by default; `lime` or `cobalt` to highlight. White text on cobalt.
 - **ListRow:** compact card with a 40×52 poster, title, small subtitle and score on the right.
-- **BottomNav:** four chips: Swipe, Ranks, Later, Friends.
+- **BottomNav:** four chips: Home, Ranks, Later, Friends.
 - **SwipeCard:** large poster, title, year and genre. Tilts up to 8 degrees as it's dragged.
 - **RatingTicket:** poster, dashed divider, huge cobalt score, slider from 1 to 10 in steps of 0.5.
 
